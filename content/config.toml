@@ -1,8 +1,8 @@
 [site]
 title = "Hongji Li"
-description = "Personal homepage for Hongji Li, focused on data mining, recommender systems, LTV/GMV prediction, and LLM agents."
+description = "Personal homepage for Hongji Li, focused on data mining, multimodal large language models, and representation learning."
 favicon = "/favicon.svg"
-last_updated = "May 28, 2026"
+last_updated = "June 30, 2026"
 
 [author]
 name = "Hongji Li"

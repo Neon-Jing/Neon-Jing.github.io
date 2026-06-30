@@ -3,11 +3,9 @@ title = "About"
 
 [profile]
 research_interests = [
-  "Multimodal recommender systems",
-  "User behavior modeling",
-  "LTV and GMV prediction",
-  "LLM alignment",
-  "Agent simulation and coordination"
+  "Data Mining",
+  "Multimodal Large Language Models",
+  "Representation Learning"
 ]
 
 [[sections]]
