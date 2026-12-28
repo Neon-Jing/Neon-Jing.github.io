@@ -1,0 +1,187 @@
+---
+---
+
+/*
+ *    Minimal Mistakes Jekyll Theme
+ *
+ *  - Michael Rose
+ *  - mademistakes.com
+ *  - https://twitter.com/mmistakes
+ *
+*/
+
+@import "vendor/breakpoint/breakpoint"; // media query mixins
+@import "variables";
+@import "mixins";
+@import "vendor/susy/susy";
+
+@import "reset";
+@import "base";
+
+@import "utilities";
+@import "animations";
+@import "tables";
+@import "buttons";
+@import "notices";
+@import "masthead";
+@import "navigation";
+@import "footer";
+@import "syntax";
+
+@import "forms";
+
+@import "page";
+@import "archive";
+@import "sidebar";
+
+@import "vendor/font-awesome/fontawesome";
+@import "vendor/font-awesome/solid";
+@import "vendor/font-awesome/brands";
+@import "vendor/magnific-popup/magnific-popup";
+@import "print";
+
+.paper-box {
+    display: flex;
+    justify-content: left;
+    align-items: center;
+    flex-direction: row;
+    flex-wrap: wrap;
+    border-bottom: 1px #efefef solid;
+    padding: 2em 0 2em 0;
+    
+
+    .paper-box-image{
+        justify-content: center;
+        display: flex;
+        width: 100%;
+        order: 2;
+        img {
+            max-width: 400px;
+            box-shadow: 3px 3px 6px #888;
+            object-fit: cover;
+        }
+    }
+    
+    .paper-box-text{
+        max-width: 100%;
+        order: 1;
+    }
+    
+    @include breakpoint($medium) {
+        .paper-box-image{
+            justify-content: left;
+            min-width: 200px;
+            max-width: 40%;
+            order: 1;
+        }
+        
+        .paper-box-text{
+            justify-content: left;
+            padding-left: 2em;
+            max-width: 60%;
+            order: 2;
+        }
+
+    }
+
+
+}
+
+$scroll_offset : 2em;
+h1:before, .anchor:before { 
+    content: ''; 
+    display: block; 
+    position: relative; 
+    width: 0; 
+    height: $scroll_offset; 
+    margin-top: -$scroll_offset;
+}
+
+.badge {
+    padding-left: 1rem;
+    padding-right: 1rem;
+    position: absolute;
+    margin-top: .5em;
+    margin-left: -.5em;
+    color: white;
+    background-color: #00369f;
+    font-size: .8em;
+}
+/* Publications: topic groups, thumbnails, link buttons, BibTeX panel */
+details[data-publications] {
+    margin: 1em 0 0 0;
+    > summary {
+        cursor: pointer;
+        padding: .4em 0;
+        border-bottom: 2px solid #00369f;
+    }
+}
+.pub-group-title {
+    font-size: 1.15em;
+    font-weight: bold;
+}
+.paper-box {
+    .paper-box-image {
+        > div { position: relative; width: 100%; max-width: 400px; }
+        img {
+            width: 100%;
+            max-height: 260px;
+            object-fit: contain;
+            background: #fff;
+        }
+    }
+    .paper-box-text {
+        width: 100%;
+        p { margin: 0 0 .4em 0; font-size: .85em; }
+        .paper-title { font-size: .95em; font-weight: bold; }
+    }
+}
+.paper-links {
+    display: flex;
+    flex-wrap: wrap;
+    gap: .4em;
+    a, button {
+        font: inherit;
+        font-size: .75em;
+        line-height: 1.6;
+        padding: 0 .7em;
+        border: 1px solid #00369f;
+        border-radius: 3px;
+        background: #fff;
+        color: #00369f;
+        text-decoration: none;
+        cursor: pointer;
+        &:hover { background: #00369f; color: #fff; }
+    }
+}
+.bibtex-panel {
+    position: relative;
+    margin-top: .6em;
+    pre {
+        margin: 0;
+        padding: .8em;
+        font-size: .65em;
+        white-space: pre-wrap;
+        word-break: break-word;
+        background: #f6f6f6;
+        border: 1px solid #e5e5e5;
+    }
+    .js-bibtex-copy {
+        position: absolute;
+        top: .4em;
+        right: .4em;
+        font-size: .65em;
+        padding: 0 .6em;
+        border: 1px solid #bbb;
+        border-radius: 3px;
+        background: #fff;
+        cursor: pointer;
+    }
+}
+
+/* Narrow screens: thumbnail above the text */
+.paper-box .paper-box-image { order: 1; margin-bottom: 1em; }
+.paper-box .paper-box-text { order: 2; }
+@include breakpoint($medium) {
+    .paper-box .paper-box-image { margin-bottom: 0; }
+}

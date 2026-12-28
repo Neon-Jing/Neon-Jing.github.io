@@ -1,0 +1,158 @@
+# Papers, checked against Google Scholar (user=lqFaDTMAAAAJ), Crossref and arXiv on 2026-12-29.
+# Within a group, papers are shown in the order they appear here.
+# `topic` must be a key in publication_topics.yml. The site author's name is set in bold automatically.
+
+- id: mari
+  topic: llm
+  title: "Multi-Adapter Representation Interventions via Energy Calibration"
+  authors: ["Manjiang Yu", "Hongji Li", "Junwei Chen", "Xue Li", "Priyanka Singh", "Yang Cao", "Lijie Hu"]
+  badge: "ICML 2026"
+  venue_full: "International Conference on Machine Learning"
+  link: "https://arxiv.org/abs/2605.28722"
+  arxiv: "https://arxiv.org/abs/2605.28722"
+  code: "https://github.com/V1centNevwake/MARI"
+  image: "images/papers/mari.png"
+  bibtex: |-
+    @inproceedings{yu2026mari,
+      title     = {Multi-Adapter Representation Interventions via Energy Calibration},
+      author    = {Yu, Manjiang and Li, Hongji and Chen, Junwei and Li, Xue and Singh, Priyanka and Cao, Yang and Hu, Lijie},
+      booktitle = {Proceedings of the 43rd International Conference on Machine Learning},
+      year      = {2026}
+    }
+
+- id: pixel
+  topic: llm
+  title: "PIXEL: Adaptive Steering Via Position-wise Injection with eXact Estimated Levels under a Subspace Calibration"
+  authors: ["Manjiang Yu", "Hongji Li", "Priyanka Singh", "Xue Li", "Di Wang", "Lijie Hu"]
+  badge: "WWW 2026"
+  venue_full: "The ACM Web Conference"
+  link: "https://arxiv.org/abs/2510.10205"
+  arxiv: "https://arxiv.org/abs/2510.10205"
+  paper: "https://doi.org/10.1145/3774904.3792273"
+  code: "https://github.com/V1centNevwake/PIXEL-Adaptive-Steering"
+  image: "images/papers/pixel.png"
+  bibtex: |-
+    @inproceedings{yu2026pixel,
+      title     = {PIXEL: Adaptive Steering Via Position-wise Injection with eXact Estimated Levels under a Subspace Calibration},
+      author    = {Yu, Manjiang and Li, Hongji and Singh, Priyanka and Li, Xue and Wang, Di and Hu, Lijie},
+      booktitle = {Proceedings of the ACM Web Conference 2026},
+      pages     = {1574--1585},
+      year      = {2026},
+      doi       = {10.1145/3774904.3792273}
+    }
+
+- id: unlearn
+  topic: llm
+  title: "Towards Reasoning-Preserving Unlearning in Multimodal Large Language Models"
+  authors: ["Hongji Li", "Manjiang Yu", "Junchi Yao", "Priyanka Singh", "Xue Li", "Di Wang", "Lijie Hu"]
+  badge: "CVPR 2026"
+  venue_full: "IEEE/CVF Conference on Computer Vision and Pattern Recognition"
+  link: "https://arxiv.org/abs/2512.17911"
+  arxiv: "https://arxiv.org/abs/2512.17911"
+  paper: "https://openaccess.thecvf.com/content/CVPR2026/html/Li_Towards_Reasoning-Preserving_Unlearning_in_Multimodal_Large_Language_Models_CVPR_2026_paper.html"
+  image: "images/papers/unlearn.png"
+  bibtex: |-
+    @inproceedings{li2026reasoning,
+      title     = {Towards Reasoning-Preserving Unlearning in Multimodal Large Language Models},
+      author    = {Li, Hongji and Yu, Manjiang and Yao, Junchi and Singh, Priyanka and Li, Xue and Wang, Di and Hu, Lijie},
+      booktitle = {Proceedings of the IEEE/CVF Conference on Computer Vision and Pattern Recognition (CVPR)},
+      pages     = {10251--10261},
+      year      = {2026}
+    }
+
+- id: sembid
+  topic: rec
+  title: "On the Role of Language Representations in Auto-Bidding: Findings and Implications"
+  authors: ["Guanyu Zhu", "Jining Luan", "Hanwen Du", "Xinyu Fang", "Sibo Xu", "Ersheng Ni", "Hongji Li", "Jincheng Fang", "Ronghao Chen", "Huacan Wang", "Xuanqi Lan", "Yiqi Sun", "Youhua Li"]
+  badge: "CIKM 2026"
+  venue_full: "ACM International Conference on Information and Knowledge Management"
+  link: "https://arxiv.org/abs/2605.05833"
+  arxiv: "https://arxiv.org/abs/2605.05833"
+  paper: "https://doi.org/10.1145/3799682.3840985"
+  code: "https://github.com/AlanYu04/SemBid-CIKM2026"
+  image: "images/papers/sembid.png"
+  bibtex: |-
+    @inproceedings{zhu2026role,
+      title     = {On the Role of Language Representations in Auto-Bidding: Findings and Implications},
+      author    = {Zhu, Guanyu and Luan, Jining and Du, Hanwen and Fang, Xinyu and Xu, Sibo and Ni, Ersheng and Li, Hongji and Fang, Jincheng and Chen, Ronghao and Wang, Huacan and Lan, Xuanqi and Sun, Yiqi and Li, Youhua},
+      booktitle = {Proceedings of the 35th ACM International Conference on Information and Knowledge Management},
+      pages     = {6724--6735},
+      year      = {2026},
+      doi       = {10.1145/3799682.3840985}
+    }
+
+- id: fdrec
+  topic: rec
+  title: "Frequency-Decoupled Distillation for Efficient Multimodal Recommendation"
+  authors: ["Ziyi Zhuang", "Hongji Li", "Junchen Fu", "Jiacheng Liu", "Joemon M. Jose", "Youhua Li", "Yongxin Ni"]
+  badge: "CIKM 2025"
+  venue_full: "ACM International Conference on Information and Knowledge Management"
+  link: "https://doi.org/10.1145/3746252.3761242"
+  paper: "https://doi.org/10.1145/3746252.3761242"
+  bibtex: |-
+    @inproceedings{zhuang2025frequency,
+      title     = {Frequency-Decoupled Distillation for Efficient Multimodal Recommendation},
+      author    = {Zhuang, Ziyi and Li, Hongji and Fu, Junchen and Liu, Jiacheng and Jose, Joemon M. and Li, Youhua and Ni, Yongxin},
+      booktitle = {Proceedings of the 34th ACM International Conference on Information and Knowledge Management},
+      pages     = {4571--4581},
+      year      = {2025},
+      doi       = {10.1145/3746252.3761242}
+    }
+
+- id: guider
+  topic: rec
+  title: "Teach Me How to Denoise: A Universal Framework for Denoising Multi-modal Recommender Systems via Guided Calibration"
+  authors: ["Hongji Li", "Hanwen Du", "Youhua Li", "Junchen Fu", "Chunxiao Li", "Ziyi Zhuang", "Jiakang Li", "Yongxin Ni"]
+  badge: "WSDM 2025"
+  venue_full: "ACM International Conference on Web Search and Data Mining"
+  link: "https://arxiv.org/abs/2504.14214"
+  arxiv: "https://arxiv.org/abs/2504.14214"
+  paper: "https://doi.org/10.1145/3701551.3703507"
+  code: "https://github.com/Neon-Jing/Guider"
+  image: "images/papers/guider.png"
+  bibtex: |-
+    @inproceedings{li2025teach,
+      title     = {Teach Me How to Denoise: A Universal Framework for Denoising Multi-modal Recommender Systems via Guided Calibration},
+      author    = {Li, Hongji and Du, Hanwen and Li, Youhua and Fu, Junchen and Li, Chunxiao and Zhuang, Ziyi and Li, Jiakang and Ni, Yongxin},
+      booktitle = {Proceedings of the Eighteenth ACM International Conference on Web Search and Data Mining},
+      pages     = {782--791},
+      year      = {2025},
+      doi       = {10.1145/3701551.3703507}
+    }
+
+- id: dad
+  topic: vision
+  title: "Distill Any Depth: Distillation Creates a Stronger Monocular Depth Estimator"
+  authors: ["Xiankang He", "Dongyan Guo", "Hongji Li", "Ying Cui", "Libo Weng", "Ruibo Li", "Chi Zhang"]
+  badge: "CVPR 2026 Findings"
+  venue_full: "IEEE/CVF Conference on Computer Vision and Pattern Recognition, Findings"
+  link: "https://arxiv.org/abs/2502.19204"
+  arxiv: "https://arxiv.org/abs/2502.19204"
+  paper: "https://openaccess.thecvf.com/content/CVPR2026F/html/He_Distill_Any_Depth_Distillation_Creates_a_Stronger_Monocular_Depth_Estimator_CVPRF_2026_paper.html"
+  code: "https://github.com/Westlake-AGI-Lab/Distill-Any-Depth"
+  project: "https://distill-any-depth-official.github.io/"
+  image: "images/papers/dad.png"
+  bibtex: |-
+    @inproceedings{he2026distill,
+      title     = {Distill Any Depth: Distillation Creates a Stronger Monocular Depth Estimator},
+      author    = {He, Xiankang and Guo, Dongyan and Li, Hongji and Cui, Ying and Weng, Libo and Li, Ruibo and Zhang, Chi},
+      booktitle = {Findings of the IEEE/CVF Conference on Computer Vision and Pattern Recognition (CVPR)},
+      pages     = {591--601},
+      year      = {2026}
+    }
+
+- id: physicsmind
+  topic: vision
+  title: "PhysicsMind: Sim and Real Mechanics Benchmarking for Physical Reasoning and Prediction in Foundational VLMs and World Models"
+  authors: ["Chak-Wing Mak", "Guanyu Zhu", "Boyi Zhang", "Hongji Li", "Xiaowei Chi", "Kevin Zhang", "Yichen Wu", "Yangfan He", "Chun-Kai Fan", "Wentao Lu", "Kuangzhi Ge", "Xinyu Fang", "Hongyang He", "Kuan Lu", "Tianxiang Xu", "Li Zhang", "Yongxin Ni", "Youhua Li", "Shanghang Zhang"]
+  badge: "arXiv 2026"
+  link: "https://arxiv.org/abs/2601.16007"
+  arxiv: "https://arxiv.org/abs/2601.16007"
+  image: "images/papers/physicsmind.png"
+  bibtex: |-
+    @article{mak2026physicsmind,
+      title   = {PhysicsMind: Sim and Real Mechanics Benchmarking for Physical Reasoning and Prediction in Foundational VLMs and World Models},
+      author  = {Mak, Chak-Wing and Zhu, Guanyu and Zhang, Boyi and Li, Hongji and Chi, Xiaowei and Zhang, Kevin and Wu, Yichen and He, Yangfan and Fan, Chun-Kai and Lu, Wentao and Ge, Kuangzhi and Fang, Xinyu and He, Hongyang and Lu, Kuan and Xu, Tianxiang and Zhang, Li and Ni, Yongxin and Li, Youhua and Zhang, Shanghang},
+      journal = {arXiv preprint arXiv:2601.16007},
+      year    = {2026}
+    }

@@ -1,0 +1,21 @@
+{% comment %}
+  One paper: thumbnail with a venue badge, linked title, authors (site author in bold), venue, link buttons.
+{% endcomment %}
+{% assign paper = include.paper %}
+{% assign card_id = paper.id %}
+{% capture author_line %}{% for a in paper.authors %}{% unless forloop.first %}, {% endunless %}{% if a == site.author.name %}<strong>{{ a }}</strong>{% else %}{{ a }}{% endif %}{% endfor %}{% endcapture %}
+<div class="paper-box"><div class="paper-box-image"><div><div class="badge">{{ paper.badge }}</div><img src="{{ paper.image | default: 'images/500x300.png' }}" alt="{{ paper.title | escape }}" loading="lazy"></div></div>
+<div class="paper-box-text">
+<p class="paper-title"><a href="{{ paper.link }}">{{ paper.title }}</a></p>
+<p class="paper-authors">{{ author_line | strip }}</p>
+<p class="paper-venue"><strong>{{ paper.badge }}</strong>{% if paper.venue_full %}. <em>{{ paper.venue_full }}</em>{% endif %}</p>
+<div class="paper-links">
+{% if paper.arxiv %}<a href="{{ paper.arxiv }}">arXiv</a>{% endif %}
+{% if paper.paper %}<a href="{{ paper.paper }}">Paper</a>{% endif %}
+{% if paper.code %}<a href="{{ paper.code }}">Code</a>{% endif %}
+{% if paper.project %}<a href="{{ paper.project }}">Project</a>{% endif %}
+{% if paper.bibtex %}<button type="button" class="js-bibtex" aria-expanded="false" aria-controls="bibtex-{{ card_id }}">BibTeX</button>{% endif %}
+</div>
+{% if paper.bibtex %}<div class="bibtex-panel" id="bibtex-{{ card_id }}" hidden><button type="button" class="js-bibtex-copy">Copy</button><pre>{{ paper.bibtex | escape }}</pre></div>{% endif %}
+</div>
+</div>
