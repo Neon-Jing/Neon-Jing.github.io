@@ -16,14 +16,6 @@ I am especially interested in building representations that remain useful beyond
 
 Before starting my Ph.D., I studied Artificial Intelligence at Lanzhou University and worked across academic and industrial research settings, including Alibaba Group, MBZUAI, University College Dublin, Westlake University, and UNC Chapel Hill. These experiences shaped my interest in methods that are technically grounded, empirically useful, and aware of the gap between model behavior and real-world deployment.
 
-# 🔥 News
-- *2026*: &nbsp;🎉 **On the Role of Language Representations in Auto-Bidding: Findings and Implications** appears at **CIKM 2026**.
-- *2026*: &nbsp;🎉 **Multi-Adapter Representation Interventions via Energy Calibration** is accepted to **ICML 2026**.
-- *2026*: &nbsp;🎉 **Towards Reasoning-Preserving Unlearning in Multimodal Large Language Models** appears at **CVPR 2026**, and **Distill Any Depth** in **CVPR 2026 Findings**.
-- *2026*: &nbsp;🎉 **PIXEL** appears at **WWW 2026**.
-- *2025*: &nbsp;🎉 **Frequency-Decoupled Distillation for Efficient Multimodal Recommendation** appears at **CIKM 2025**.
-- *2025*: &nbsp;🎉 **Teach Me How to Denoise** appears at **WSDM 2025**.
-
 # 📝 Publications
 
 {% for group in site.data.publication_topics %}

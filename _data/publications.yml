@@ -132,7 +132,7 @@
   paper: "https://openaccess.thecvf.com/content/CVPR2026F/html/He_Distill_Any_Depth_Distillation_Creates_a_Stronger_Monocular_Depth_Estimator_CVPRF_2026_paper.html"
   code: "https://github.com/Westlake-AGI-Lab/Distill-Any-Depth"
   project: "https://distill-any-depth-official.github.io/"
-  image: "images/papers/dad.png"
+  image: "images/papers/dad_method.png"
   bibtex: |-
     @inproceedings{he2026distill,
       title     = {Distill Any Depth: Distillation Creates a Stronger Monocular Depth Estimator},
