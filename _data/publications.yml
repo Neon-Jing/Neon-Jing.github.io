@@ -89,6 +89,7 @@
   venue_full: "ACM International Conference on Information and Knowledge Management"
   link: "https://doi.org/10.1145/3746252.3761242"
   paper: "https://doi.org/10.1145/3746252.3761242"
+  image: "images/papers/fdrec.png"
   bibtex: |-
     @inproceedings{zhuang2025frequency,
       title     = {Frequency-Decoupled Distillation for Efficient Multimodal Recommendation},

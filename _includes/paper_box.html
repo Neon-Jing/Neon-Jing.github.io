@@ -4,7 +4,7 @@
 {% assign paper = include.paper %}
 {% assign card_id = paper.id %}
 {% capture author_line %}{% for a in paper.authors %}{% unless forloop.first %}, {% endunless %}{% if a == site.author.name %}<strong>{{ a }}</strong>{% else %}{{ a }}{% endif %}{% endfor %}{% endcapture %}
-<div class="paper-box"><div class="paper-box-image"><div><div class="badge">{{ paper.badge }}</div><img src="{{ paper.image | default: 'images/500x300.png' }}" alt="{{ paper.title | escape }}" loading="lazy"></div></div>
+<div class="paper-box"><div class="paper-box-image"><div><div class="badge">{{ paper.badge }}</div><img src="{{ paper.image }}" alt="{{ paper.title | escape }}" loading="lazy"></div></div>
 <div class="paper-box-text">
 <p class="paper-title"><a href="{{ paper.link }}">{{ paper.title }}</a></p>
 <p class="paper-authors">{{ author_line | strip }}</p>

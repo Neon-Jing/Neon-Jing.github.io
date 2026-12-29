@@ -37,12 +37,11 @@ Before starting my Ph.D., I studied Artificial Intelligence at Lanzhou Universit
 {% endfor %}
 
 # 📖 Educations
-- **Ph.D. in Machine Learning**, Mohamed bin Zayed University of Artificial Intelligence (MBZUAI), Abu Dhabi, UAE.
-- **B.AI** (Artificial Intelligence), Lanzhou University, China.
+- *2026.09 - Present*, **Ph.D. in Machine Learning**, Mohamed bin Zayed University of Artificial Intelligence (MBZUAI), Abu Dhabi, UAE.
+- *2021.09 - 2025.09*, **B.AI** (Artificial Intelligence), Lanzhou University, China.
 
 # 💻 Internships
-- *2025.05 - Present*, **Algorithm Engineering Intern**, Alibaba Group. Generative LTV prediction and confirmed GMV forecasting, with emphasis on production-facing value prediction and decision-oriented modeling.
-- *2025.06 - Present*, **Remote Research**, MBZUAI. Advisor: Dr. Lijie Hu. LLM alignment, privacy safety, and explainable AI.
+- *2025.05 - 2026.09*, **Algorithm Engineering Intern**, Alibaba Group. Generative LTV prediction and confirmed GMV forecasting, with emphasis on production-facing value prediction and decision-oriented modeling.
 - *2023.12 - 2025.02*, **Visiting Student**, University College Dublin. Advisor: Dr. Ruihai Dong. Explainable recommendation algorithms and their industrial implementation.
 - *2023.05 - 2023.11*, **Visiting Student**, AGI Lab, Westlake University. Advisor: Dr. Chi Zhang. Monocular depth estimation and AI-generated content.
 - *2022.06 - 2022.09*, **Remote Research**, University of North Carolina at Chapel Hill. Advisor: Dr. Edward Gehringer. How artificial intelligence can enhance student learning in online platforms.
